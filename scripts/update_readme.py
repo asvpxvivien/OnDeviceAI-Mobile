@@ -253,8 +253,7 @@ def update_archive(new_articles: list[Article], categories: list[dict], now: dat
         content = (
             f"# 📰 On-Device AI News — {calendar.month_name[now.month]} {now.year}\n\n"
             "[← Back to the archive index](../README.md)\n\n"
-            "Newest updates first. Generated automatically from the sources in "
-            "[`sources/feeds.json`](../../sources/feeds.json).\n\n"
+            "Newest updates first.\n\n"
             f"{ENTRIES_MARKER}\n"
         )
 
