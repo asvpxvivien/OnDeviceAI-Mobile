@@ -99,7 +99,7 @@ _Last automatic update: 29 November 2026 · [Browse the full archive →](news/R
 - [Microsoft Aion Instruct Is the Free Windows AI Model — How to Run It Today](https://dev.to/shamuddin/microsoft-aion-instruct-is-the-free-windows-ai-model-how-to-run-it-today-4lbf) — DEV #ondeviceai · 29 Nov 2026
 - [Stop Using One Prompt for Every Photo! Local Image Classification Before Calling Firebase AI Logic GenerativeModel](https://dev.to/gde/stop-using-one-prompt-for-every-photo-local-image-classification-before-calling-firebase-ai-logic-20gk) — DEV #mediapipe · 22 Nov 2026
 - [v0.11.1](https://github.com/software-mansion/react-native-executorch/releases/tag/v0.11.1) — React Native ExecuTorch Releases · 19 Nov 2026
-- [On-device LLMs in React Native (2026) — Xybrid vs llama.rn vs React Native ExecuTorch](https://dev.to/xybrid/on-device-llms-in-react-native-2026-xybrid-vs-llamarn-vs-react-native-executorch-5612) — DEV #executorch · 14 Nov 2026
+- [On-device LLMs in React Native (2026): Xybrid vs llama.rn vs React Native ExecuTorch](https://dev.to/xybrid/on-device-llms-in-react-native-2026-xybrid-vs-llamarn-vs-react-native-executorch-5612) — DEV #executorch · 14 Nov 2026
 
 ### 📘 Articles & Research
 

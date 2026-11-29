@@ -88,12 +88,19 @@ def normalize_url(url: str) -> str:
         for key, value in parse_qsl(parts.query, keep_blank_values=True)
         if key.lower() not in TRACKING_PARAMS and not key.lower().startswith("utm_")
     ]
-    return urlunsplit((parts.scheme, parts.netloc, parts.path, urlencode(query), ""))
+    url = urlunsplit((parts.scheme, parts.netloc, parts.path, urlencode(query), ""))
+    # Parentheses and spaces would end a Markdown link early: percent-encode them.
+    return url.replace("(", "%28").replace(")", "%29").replace(" ", "%20")
 
 
 def clean_title(title: str) -> str:
-    """Collapse whitespace and escape characters that break Markdown links."""
+    """Collapse whitespace and escape characters that break Markdown links.
+
+    Feed titles come from third parties (anyone can publish on DEV), so ``<``
+    and ``>`` are escaped: a title can never inject HTML or a fake
+    ``<!-- NEWS-END -->`` marker into the README."""
     title = " ".join(title.split())
+    title = title.replace("<", "&lt;").replace(">", "&gt;")
     return title.replace("[", "\\[").replace("]", "\\]")
 
 
