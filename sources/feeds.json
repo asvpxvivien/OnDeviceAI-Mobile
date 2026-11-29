@@ -1,0 +1,54 @@
+{
+  "settings": {
+    "max_age_days": 30,
+    "max_new_per_source": 3,
+    "readme_official_per_category": 4,
+    "readme_community_per_category": 2,
+    "readme_items_per_source": 1
+  },
+  "categories": [
+    {"name": "Android", "emoji": "🤖"},
+    {"name": "iOS & Apple", "emoji": "🍎"},
+    {"name": "Flutter", "emoji": "💙"},
+    {"name": "Cross-Platform Runtimes", "emoji": "🌐"},
+    {"name": "Articles & Research", "emoji": "📘"}
+  ],
+  "feeds": [
+    { "name": "Android Developers Blog", "url": "https://developer.android.com/static/blog/atom.xml", "category": "Android", "type": "official", "enabled": true, "include": ["on-device", "on device", "offline", "Gemini Nano", "AICore", "ML Kit", "LiteRT", "MediaPipe", "AI Edge", "Gemma"] },
+    { "name": "LiteRT Releases", "url": "https://github.com/google-ai-edge/LiteRT/releases.atom", "category": "Android", "type": "official", "enabled": true, "exclude": ["nightly", "-rc", "dev"] },
+    { "name": "LiteRT-LM Releases", "url": "https://github.com/google-ai-edge/LiteRT-LM/releases.atom", "category": "Android", "type": "official", "enabled": true, "exclude": ["nightly", "-rc", "dev"] },
+    { "name": "LiteRT Torch Releases", "url": "https://github.com/google-ai-edge/litert-torch/releases.atom", "category": "Android", "type": "official", "enabled": true, "exclude": ["nightly", "-rc", "dev"] },
+    { "name": "MediaPipe Releases", "url": "https://github.com/google-ai-edge/mediapipe/releases.atom", "category": "Android", "type": "official", "enabled": true },
+    { "name": "AI Edge Gallery Releases", "url": "https://github.com/google-ai-edge/gallery/releases.atom", "category": "Android", "type": "official", "enabled": true },
+    { "name": "DEV #mlkit", "url": "https://dev.to/feed/tag/mlkit", "category": "Android", "type": "community", "enabled": true },
+    { "name": "DEV #litert", "url": "https://dev.to/feed/tag/litert", "category": "Android", "type": "community", "enabled": true },
+    { "name": "DEV #gemininano", "url": "https://dev.to/feed/tag/gemininano", "category": "Android", "type": "community", "enabled": true },
+
+    { "name": "Apple Developer News", "url": "https://developer.apple.com/news/rss/news.rss", "category": "iOS & Apple", "type": "official", "enabled": true, "include": ["Machine Learning", "Core ML", "Create ML", "Foundation Models", "Apple Intelligence", "Vision", "on-device"] },
+    { "name": "MLX Swift Releases", "url": "https://github.com/ml-explore/mlx-swift/releases.atom", "category": "iOS & Apple", "type": "official", "enabled": true },
+    { "name": "MLX Swift LM Releases", "url": "https://github.com/ml-explore/mlx-swift-lm/releases.atom", "category": "iOS & Apple", "type": "official", "enabled": true },
+    { "name": "Core ML Tools Releases", "url": "https://github.com/apple/coremltools/releases.atom", "category": "iOS & Apple", "type": "official", "enabled": true, "exclude": [".dev", "b1", "b2", "b3"] },
+    { "name": "Swift Transformers Releases", "url": "https://github.com/huggingface/swift-transformers/releases.atom", "category": "iOS & Apple", "type": "official", "enabled": true },
+    { "name": "WhisperKit Releases", "url": "https://github.com/argmaxinc/WhisperKit/releases.atom", "category": "iOS & Apple", "type": "community", "enabled": true },
+    { "name": "DEV #coreml", "url": "https://dev.to/feed/tag/coreml", "category": "iOS & Apple", "type": "community", "enabled": true },
+    { "name": "DEV #applefoundationmodels", "url": "https://dev.to/feed/tag/applefoundationmodels", "category": "iOS & Apple", "type": "community", "enabled": true },
+
+    { "name": "flutter_gemma Releases", "url": "https://github.com/DenisovAV/flutter_edge_ai/releases.atom", "category": "Flutter", "type": "community", "enabled": true, "exclude": ["Native Libraries"] },
+    { "name": "DEV #flutter (on-device AI)", "url": "https://dev.to/feed/tag/flutter", "category": "Flutter", "type": "community", "enabled": true, "include": ["on-device", "on device", "offline AI", "local LLM", "local AI", "LiteRT", "TFLite", "TensorFlow Lite", "ML Kit", "MLKit", "MediaPipe", "Gemma", "Gemini Nano", "llama.cpp", "ONNX", "Core ML", "edge AI"] },
+
+    { "name": "MLX Releases", "url": "https://github.com/ml-explore/mlx/releases.atom", "category": "Cross-Platform Runtimes", "type": "official", "enabled": true },
+    { "name": "MLC LLM Releases", "url": "https://github.com/mlc-ai/mlc-llm/releases.atom", "category": "Cross-Platform Runtimes", "type": "official", "enabled": true, "exclude": [".dev"] },
+    { "name": "ExecuTorch Releases", "url": "https://github.com/pytorch/executorch/releases.atom", "category": "Cross-Platform Runtimes", "type": "official", "enabled": false, "exclude": ["ciflow"] },
+    { "name": "llama.cpp Releases", "url": "https://github.com/ggml-org/llama.cpp/releases.atom", "category": "Cross-Platform Runtimes", "type": "official", "enabled": false },
+    { "name": "Cactus Releases", "url": "https://github.com/cactus-compute/cactus/releases.atom", "category": "Cross-Platform Runtimes", "type": "community", "enabled": true },
+    { "name": "React Native ExecuTorch Releases", "url": "https://github.com/software-mansion/react-native-executorch/releases.atom", "category": "Cross-Platform Runtimes", "type": "community", "enabled": true, "exclude": ["-libs"] },
+    { "name": "DEV #ondeviceai", "url": "https://dev.to/feed/tag/ondeviceai", "category": "Cross-Platform Runtimes", "type": "community", "enabled": true },
+    { "name": "DEV #mediapipe", "url": "https://dev.to/feed/tag/mediapipe", "category": "Cross-Platform Runtimes", "type": "community", "enabled": true },
+    { "name": "DEV #tensorflowlite", "url": "https://dev.to/feed/tag/tensorflowlite", "category": "Cross-Platform Runtimes", "type": "community", "enabled": true },
+    { "name": "DEV #executorch", "url": "https://dev.to/feed/tag/executorch", "category": "Cross-Platform Runtimes", "type": "community", "enabled": true },
+
+    { "name": "Apple Machine Learning Research", "url": "https://machinelearning.apple.com/rss.xml", "category": "Articles & Research", "type": "official", "enabled": true },
+    { "name": "PyTorch Blog", "url": "https://pytorch.org/blog/feed/", "category": "Articles & Research", "type": "official", "enabled": true, "include": ["ExecuTorch", "mobile", "on-device", "on device", "edge AI", "edge devices"] },
+    { "name": "Hugging Face Blog", "url": "https://huggingface.co/blog/feed.xml", "category": "Articles & Research", "type": "official", "enabled": true, "include": ["on-device", "on device", "mobile", "phone", "edge AI", "edge devices", "GGUF", "llama.cpp", "MLX", "Core ML", "ONNX", "LiteRT", "ExecuTorch", "smol", "SmolLM", "SmolVLM"] }
+  ]
+}

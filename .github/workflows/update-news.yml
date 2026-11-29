@@ -1,0 +1,51 @@
+name: Update news
+
+on:
+  schedule:
+    # Every day at 07:00 and 19:00 UTC.
+    - cron: "0 7,19 * * *"
+  # Allows running the workflow manually from the "Actions" tab.
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Never run two updates at the same time.
+concurrency:
+  group: update-news
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v6
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Update README and news archive
+        run: python scripts/update_readme.py
+
+      - name: Commit and push if something changed
+        run: |
+          # Commits are authored by the repository owner (GitHub no-reply email),
+          # so they appear in the owner's contribution graph.
+          git config user.name "Vivien Amagbegnon"
+          git config user.email "100402715+asvpxvivien@users.noreply.github.com"
+          git add README.md news/
+          if git diff --cached --quiet; then
+            echo "No new articles: nothing to commit."
+            exit 0
+          fi
+          git commit -m "chore: update on-device AI news"
+          git push
