@@ -71,7 +71,7 @@ Most real apps combine both: on-device for fast, private, everyday tasks, and cl
 The freshest releases of on-device AI runtimes and the latest articles from official blogs and the community.
 
 <!-- NEWS-START -->
-_Last automatic update: 29 November 2026 · [Browse the full archive →](news/README.md)_
+_Last automatic update: 30 November 2026 · [Browse the full archive →](news/README.md)_
 
 ### 🤖 Android
 
@@ -80,7 +80,6 @@ _Last automatic update: 29 November 2026 · [Browse the full archive →](news/R
 - [MediaPipe v1.2.3](https://github.com/google-ai-edge/mediapipe/releases/tag/v1.2.3) — MediaPipe Releases · 12 Nov 2026
 - [1.0.23](https://github.com/google-ai-edge/gallery/releases/tag/1.0.23) — AI Edge Gallery Releases · 4 Nov 2026
 - [Building an Offline Food Scanner on Android with Google AI Edge LiteRT and CameraX](https://dev.to/tusharahmed11/building-an-offline-food-scanner-on-android-with-google-ai-edge-litert-and-camerax-1gfc) — DEV #litert · 16 Nov 2026
-- [Chrome Built-in AI and Gemini Nano: A Production Guide to the Prompt, Summarizer, and Rewriter APIs](https://dev.to/codingcatdev/chrome-built-in-ai-and-gemini-nano-a-production-guide-to-the-prompt-summarizer-and-rewriter-apis-342d) — DEV #gemininano · 31 Oct 2026
 
 ### 🍎 iOS & Apple
 
@@ -95,7 +94,7 @@ _Last automatic update: 29 November 2026 · [Browse the full archive →](news/R
 ### 🌐 Cross-Platform Runtimes
 
 - [v0.32.5](https://github.com/ml-explore/mlx/releases/tag/v0.32.5) — MLX Releases · 25 Nov 2026
-- [v4.3.0](https://github.com/cactus-compute/cactus/releases/tag/v4.3.0) — Cactus Releases · 29 Nov 2026
+- [v4.3.1](https://github.com/cactus-compute/cactus/releases/tag/v4.3.1) — Cactus Releases · 29 Nov 2026
 - [Microsoft Aion Instruct Is the Free Windows AI Model — How to Run It Today](https://dev.to/shamuddin/microsoft-aion-instruct-is-the-free-windows-ai-model-how-to-run-it-today-4lbf) — DEV #ondeviceai · 29 Nov 2026
 - [Stop Using One Prompt for Every Photo! Local Image Classification Before Calling Firebase AI Logic GenerativeModel](https://dev.to/gde/stop-using-one-prompt-for-every-photo-local-image-classification-before-calling-firebase-ai-logic-20gk) — DEV #mediapipe · 22 Nov 2026
 - [v0.11.1](https://github.com/software-mansion/react-native-executorch/releases/tag/v0.11.1) — React Native ExecuTorch Releases · 19 Nov 2026
@@ -103,7 +102,7 @@ _Last automatic update: 29 November 2026 · [Browse the full archive →](news/R
 
 ### 📘 Articles & Research
 
-- [Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon](https://huggingface.co/blog/ggml-org/llamacpp-amd-bench) — Hugging Face Blog · 26 Nov 2026
+- [Edge AI in wonderland](https://huggingface.co/blog/Arm/edge-ai-in-wonderland) — Hugging Face Blog · 30 Nov 2026
 - [ExecuTorch-TensorRT: PyTorch Robot Policies at NVIDIA TensorRT Speed](https://pytorch.org/blog/executorch-tensorrt-pytorch-robot-policies-at-nvidia-tensorrt-speed/) — PyTorch Blog · 24 Nov 2026
 - [Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth](https://machinelearning.apple.com/research/depth-pro-2-monocular) — Apple Machine Learning Research · 20 Nov 2026
 <!-- NEWS-END -->

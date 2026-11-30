@@ -17,5 +17,5 @@ Each monthly page lists the newest updates first, grouped by category:
 <!-- INDEX-START -->
 ### 2026
 
-- [November 2026](2026/2026-11.md) — 36 articles
+- [November 2026](2026/2026-11.md) — 38 articles
 <!-- INDEX-END -->
