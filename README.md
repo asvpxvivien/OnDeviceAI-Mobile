@@ -102,8 +102,8 @@ _Last automatic update: 2 December 2026 · [Browse the full archive →](news/RE
 ### 📘 Articles & Research
 
 - [Edge AI in wonderland](https://huggingface.co/blog/Arm/edge-ai-in-wonderland) — Hugging Face Blog · 30 Nov 2026
+- [On the Efficiency of Structured Pruning in Small Language Model Pretraining](https://machinelearning.apple.com/research/efficiency-structured-pruning) — Apple Machine Learning Research · 30 Nov 2026
 - [ExecuTorch-TensorRT: PyTorch Robot Policies at NVIDIA TensorRT Speed](https://pytorch.org/blog/executorch-tensorrt-pytorch-robot-policies-at-nvidia-tensorrt-speed/) — PyTorch Blog · 24 Nov 2026
-- [Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth](https://machinelearning.apple.com/research/depth-pro-2-monocular) — Apple Machine Learning Research · 20 Nov 2026
 <!-- NEWS-END -->
 
 ## 📚 News Archive
