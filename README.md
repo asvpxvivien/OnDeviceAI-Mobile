@@ -71,21 +71,20 @@ Most real apps combine both: on-device for fast, private, everyday tasks, and cl
 The freshest releases of on-device AI runtimes and the latest articles from official blogs and the community.
 
 <!-- NEWS-START -->
-_Last automatic update: 30 November 2026 · [Browse the full archive →](news/README.md)_
+_Last automatic update: 2 December 2026 · [Browse the full archive →](news/README.md)_
 
 ### 🤖 Android
 
 - [v2.1.6](https://github.com/google-ai-edge/LiteRT/releases/tag/v2.1.6) — LiteRT Releases · 29 Nov 2026
-- [v0.20.0](https://github.com/google-ai-edge/LiteRT-LM/releases/tag/v0.20.0) — LiteRT-LM Releases · 23 Nov 2026
 - [MediaPipe v1.2.3](https://github.com/google-ai-edge/mediapipe/releases/tag/v1.2.3) — MediaPipe Releases · 12 Nov 2026
 - [1.0.23](https://github.com/google-ai-edge/gallery/releases/tag/1.0.23) — AI Edge Gallery Releases · 4 Nov 2026
+- [Offline by Default: Shipping Gemini Nano Features Without a Server](https://dev.to/sivavishnu_r_1ee8971ed42d/offline-by-default-shipping-gemini-nano-features-without-a-server-4di4) — DEV #gemininano · 1 Dec 2026
 - [Building an Offline Food Scanner on Android with Google AI Edge LiteRT and CameraX](https://dev.to/tusharahmed11/building-an-offline-food-scanner-on-android-with-google-ai-edge-litert-and-camerax-1gfc) — DEV #litert · 16 Nov 2026
 
 ### 🍎 iOS & Apple
 
 - [3.33.0](https://github.com/ml-explore/mlx-swift-lm/releases/tag/3.33.0) — MLX Swift LM Releases · 17 Nov 2026
-- [1.4.0](https://github.com/huggingface/swift-transformers/releases/tag/1.4.0) — Swift Transformers Releases · 2 Nov 2026
-- [How to Search 100+ iMessage Stickers & Reaction GIFs Offline (Without Scrolling)](https://dev.to/vaultbeat/how-to-search-100-imessage-stickers-reaction-gifs-offline-without-scrolling-3183) — DEV #coreml · 26 Nov 2026
+- [The Newer YOLO Model Had Better mAP. It Counted Sheep Worse.](https://dev.to/toddsullivan/the-newer-yolo-model-had-better-map-it-counted-sheep-worse-1bel) — DEV #coreml · 1 Dec 2026
 
 ### 💙 Flutter
 
@@ -94,9 +93,9 @@ _Last automatic update: 30 November 2026 · [Browse the full archive →](news/R
 ### 🌐 Cross-Platform Runtimes
 
 - [v0.32.5](https://github.com/ml-explore/mlx/releases/tag/v0.32.5) — MLX Releases · 25 Nov 2026
+- [Running MediaPipe Pose in the browser: what the numbers look like in a real posture coach](https://dev.to/arii/running-mediapipe-pose-in-the-browser-what-the-numbers-look-like-in-a-real-posture-coach-256n) — DEV #mediapipe · 1 Dec 2026
 - [v4.3.1](https://github.com/cactus-compute/cactus/releases/tag/v4.3.1) — Cactus Releases · 29 Nov 2026
 - [Microsoft Aion Instruct Is the Free Windows AI Model — How to Run It Today](https://dev.to/shamuddin/microsoft-aion-instruct-is-the-free-windows-ai-model-how-to-run-it-today-4lbf) — DEV #ondeviceai · 29 Nov 2026
-- [Stop Using One Prompt for Every Photo! Local Image Classification Before Calling Firebase AI Logic GenerativeModel](https://dev.to/gde/stop-using-one-prompt-for-every-photo-local-image-classification-before-calling-firebase-ai-logic-20gk) — DEV #mediapipe · 22 Nov 2026
 - [v0.11.1](https://github.com/software-mansion/react-native-executorch/releases/tag/v0.11.1) — React Native ExecuTorch Releases · 19 Nov 2026
 - [On-device LLMs in React Native (2026): Xybrid vs llama.rn vs React Native ExecuTorch](https://dev.to/xybrid/on-device-llms-in-react-native-2026-xybrid-vs-llamarn-vs-react-native-executorch-5612) — DEV #executorch · 14 Nov 2026
 
