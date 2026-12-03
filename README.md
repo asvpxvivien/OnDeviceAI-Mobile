@@ -102,9 +102,9 @@ _Last automatic update: 3 December 2026 · [Browse the full archive →](news/RE
 
 ### 📘 Articles & Research
 
+- [From Models to Moments: What Developers Built During ExecuTorch Hackathon](https://pytorch.org/blog/from-models-to-moments-what-developers-built-during-executorch-hackathon/) — PyTorch Blog · 3 Dec 2026
 - [VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs](https://huggingface.co/blog/qvac/visionpsy2-blog) — Hugging Face Blog · 3 Dec 2026
 - [HyperTransport: Amortized Conditioning of T2I Generative Models](https://machinelearning.apple.com/research/hypertransport-amortized-conditioning) — Apple Machine Learning Research · 3 Dec 2026
-- [ExecuTorch-TensorRT: PyTorch Robot Policies at NVIDIA TensorRT Speed](https://pytorch.org/blog/executorch-tensorrt-pytorch-robot-policies-at-nvidia-tensorrt-speed/) — PyTorch Blog · 24 Nov 2026
 <!-- NEWS-END -->
 
 ## 📚 News Archive
