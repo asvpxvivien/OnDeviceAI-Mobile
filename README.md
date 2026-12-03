@@ -71,7 +71,7 @@ Most real apps combine both: on-device for fast, private, everyday tasks, and cl
 The freshest releases of on-device AI runtimes and the latest articles from official blogs and the community.
 
 <!-- NEWS-START -->
-_Last automatic update: 2 December 2026 · [Browse the full archive →](news/README.md)_
+_Last automatic update: 3 December 2026 · [Browse the full archive →](news/README.md)_
 
 ### 🤖 Android
 
@@ -101,7 +101,7 @@ _Last automatic update: 2 December 2026 · [Browse the full archive →](news/RE
 
 ### 📘 Articles & Research
 
-- [Edge AI in wonderland](https://huggingface.co/blog/Arm/edge-ai-in-wonderland) — Hugging Face Blog · 30 Nov 2026
+- [VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs](https://huggingface.co/blog/qvac/visionpsy2-blog) — Hugging Face Blog · 3 Dec 2026
 - [On the Efficiency of Structured Pruning in Small Language Model Pretraining](https://machinelearning.apple.com/research/efficiency-structured-pruning) — Apple Machine Learning Research · 30 Nov 2026
 - [ExecuTorch-TensorRT: PyTorch Robot Policies at NVIDIA TensorRT Speed](https://pytorch.org/blog/executorch-tensorrt-pytorch-robot-policies-at-nvidia-tensorrt-speed/) — PyTorch Blog · 24 Nov 2026
 <!-- NEWS-END -->
