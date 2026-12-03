@@ -88,6 +88,7 @@ _Last automatic update: 3 December 2026 · [Browse the full archive →](news/RE
 
 ### 💙 Flutter
 
+- [Flutter OCR: Text Recognition With ML Kit and Apple Vision](https://dev.to/manojsethi/flutter-ocr-text-recognition-with-ml-kit-and-apple-vision-179g) — DEV #flutter (on-device AI) · 3 Dec 2026
 - [Release v2.8.0](https://github.com/DenisovAV/flutter_edge_ai/releases/tag/v2.8.0) — flutter_gemma Releases · 28 Nov 2026
 
 ### 🌐 Cross-Platform Runtimes
