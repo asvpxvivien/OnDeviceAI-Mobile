@@ -75,6 +75,7 @@ _Last automatic update: 3 December 2026 · [Browse the full archive →](news/RE
 
 ### 🤖 Android
 
+- [v0.20.1](https://github.com/google-ai-edge/LiteRT-LM/releases/tag/v0.20.1) — LiteRT-LM Releases · 3 Dec 2026
 - [v2.1.6](https://github.com/google-ai-edge/LiteRT/releases/tag/v2.1.6) — LiteRT Releases · 29 Nov 2026
 - [MediaPipe v1.2.3](https://github.com/google-ai-edge/mediapipe/releases/tag/v1.2.3) — MediaPipe Releases · 12 Nov 2026
 - [1.0.23](https://github.com/google-ai-edge/gallery/releases/tag/1.0.23) — AI Edge Gallery Releases · 4 Nov 2026
