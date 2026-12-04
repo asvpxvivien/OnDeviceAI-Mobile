@@ -89,7 +89,6 @@ _Last automatic update: 4 December 2026 · [Browse the full archive →](news/RE
 
 ### Flutter
 
-- [Gemma 4 E2B as a whole offline assistant on an 8 GB Android phone: six things we learned](https://dev.to/starc_ai/gemma-4-e2b-as-a-whole-offline-assistant-on-an-8-gb-android-phone-six-things-we-learned-1on6) — DEV #flutter (on-device AI) · 4 Dec 2026
 - [Release v2.8.0](https://github.com/DenisovAV/flutter_edge_ai/releases/tag/v2.8.0) — flutter_gemma Releases · 28 Nov 2026
 
 ### Cross-Platform Runtimes
