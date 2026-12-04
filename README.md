@@ -71,13 +71,13 @@ Most real apps combine both: on-device for fast, private, everyday tasks, and cl
 The freshest releases of on-device AI runtimes and the latest articles from official blogs and the community.
 
 <!-- NEWS-START -->
-_Last automatic update: 3 December 2026 · [Browse the full archive →](news/README.md)_
+_Last automatic update: 4 December 2026 · [Browse the full archive →](news/README.md)_
 
 ### 🤖 Android
 
+- [MediaPipe 1.3.0](https://github.com/google-ai-edge/mediapipe/releases/tag/v1.3.0) — MediaPipe Releases · 3 Dec 2026
 - [v0.20.1](https://github.com/google-ai-edge/LiteRT-LM/releases/tag/v0.20.1) — LiteRT-LM Releases · 3 Dec 2026
 - [v2.1.6](https://github.com/google-ai-edge/LiteRT/releases/tag/v2.1.6) — LiteRT Releases · 29 Nov 2026
-- [MediaPipe v1.2.3](https://github.com/google-ai-edge/mediapipe/releases/tag/v1.2.3) — MediaPipe Releases · 12 Nov 2026
 - [1.0.23](https://github.com/google-ai-edge/gallery/releases/tag/1.0.23) — AI Edge Gallery Releases · 4 Nov 2026
 - [Offline by Default: Shipping Gemini Nano Features Without a Server](https://dev.to/sivavishnu_r_1ee8971ed42d/offline-by-default-shipping-gemini-nano-features-without-a-server-4di4) — DEV #gemininano · 1 Dec 2026
 - [Building an Offline Food Scanner on Android with Google AI Edge LiteRT and CameraX](https://dev.to/tusharahmed11/building-an-offline-food-scanner-on-android-with-google-ai-edge-litert-and-camerax-1gfc) — DEV #litert · 16 Nov 2026
