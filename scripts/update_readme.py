@@ -258,7 +258,7 @@ def update_archive(new_articles: list[Article], categories: list[dict], now: dat
         content = month_file.read_text(encoding="utf-8")
     else:
         content = (
-            f"# 📰 On-Device AI News — {calendar.month_name[now.month]} {now.year}\n\n"
+            f"# On-Device AI News — {calendar.month_name[now.month]} {now.year}\n\n"
             "[← Back to the archive index](../README.md)\n\n"
             "Newest updates first.\n\n"
             f"{ENTRIES_MARKER}\n"
@@ -272,18 +272,21 @@ def update_archive(new_articles: list[Article], categories: list[dict], now: dat
     if rest.lstrip().startswith(day_heading + "\n"):
         today, sep, older = rest.lstrip()[len(day_heading):].partition("\n## ")
         rest = sep.lstrip("\n") + older
+        # Keyed by category name, so older headings (e.g. with an emoji) still merge.
+        names = [c["name"] for c in categories]
         current = None
         for line in today.splitlines():
             if line.startswith("### "):
-                current = line
+                title = line[4:].strip()
+                current = next((n for n in names if title.endswith(n)), title)
             elif line.startswith("- [") and current:
                 existing.setdefault(current, []).append(line)
 
     lines = [day_heading, ""]
     for category in categories:
-        heading = f"### {category['emoji']} {category['name']}"
+        heading = f"### {category['name']}"
         items = [article_line(a) for a in new_articles if a.category == category["name"]]
-        items += existing.get(heading, [])
+        items += existing.get(category["name"], [])
         if not items:
             continue
         lines += [heading, ""] + items + [""]
@@ -362,7 +365,7 @@ def build_readme_list(articles: list[Article], config: dict) -> str:
                          total - len(official), per_source)
         items = [article_line(a) for a in official + community]
         if items:
-            parts.append(f"### {category['emoji']} {category['name']}\n\n" + "\n".join(items))
+            parts.append(f"### {category['name']}\n\n" + "\n".join(items))
     return "\n\n".join(parts)
 
 

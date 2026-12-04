@@ -7,11 +7,11 @@
     "readme_items_per_source": 1
   },
   "categories": [
-    {"name": "Android", "emoji": "🤖"},
-    {"name": "iOS & Apple", "emoji": "🍎"},
-    {"name": "Flutter", "emoji": "💙"},
-    {"name": "Cross-Platform Runtimes", "emoji": "🌐"},
-    {"name": "Articles & Research", "emoji": "📘"}
+    {"name": "Android"},
+    {"name": "iOS & Apple"},
+    {"name": "Flutter"},
+    {"name": "Cross-Platform Runtimes"},
+    {"name": "Articles & Research"}
   ],
   "feeds": [
     { "name": "Android Developers Blog", "url": "https://developer.android.com/static/blog/atom.xml", "category": "Android", "type": "official", "enabled": true, "include": ["on-device", "on device", "offline", "Gemini Nano", "AICore", "ML Kit", "LiteRT", "MediaPipe", "AI Edge", "Gemma"] },

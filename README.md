@@ -2,7 +2,7 @@
 
 <img src="assets/banner.svg" alt="On-Device AI for Mobile — Run AI directly on the phone: Android, iOS and Flutter" width="100%">
 
-# 🧠 On-Device AI for Mobile
+# On-Device AI for Mobile
 
 **A curated hub for running AI directly on the phone: Android, iOS and Flutter. Offline, private and fast.**
 
@@ -12,7 +12,7 @@ Curated resources, plus the latest releases and news, updated every day.
 [![Last commit](https://img.shields.io/github/last-commit/asvpxvivien/OnDeviceAI-Mobile?label=last%20update)](https://github.com/asvpxvivien/OnDeviceAI-Mobile/commits)
 [![Stars](https://img.shields.io/github/stars/asvpxvivien/OnDeviceAI-Mobile?style=flat&logo=github)](https://github.com/asvpxvivien/OnDeviceAI-Mobile/stargazers)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
-[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](#-contributing)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](#contributing)
 
 ![Android](https://img.shields.io/badge/Android-34A853?style=for-the-badge&logo=android&logoColor=white)
 ![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white)
@@ -23,7 +23,7 @@ Curated resources, plus the latest releases and news, updated every day.
 
 ---
 
-## 📖 Table of Contents
+## Table of Contents
 
 - [About](#-about)
 - [Why On-Device AI?](#-why-on-device-ai)
@@ -40,7 +40,7 @@ Curated resources, plus the latest releases and news, updated every day.
 - [Related Projects](#-related-projects)
 - [License](#-license)
 
-## 💡 About
+## About
 
 **On-Device AI for Mobile** is a public, continuously updated collection of resources for mobile developers who want to run AI **directly on the device** instead of calling a cloud API.
 
@@ -54,9 +54,9 @@ It covers:
 
 The goal is simple: **help mobile developers ship AI features that work offline, respect privacy and cost nothing per request.**
 
-## 🔒 Why On-Device AI?
+## Why On-Device AI?
 
-| | ☁️ Cloud AI | 📱 On-Device AI |
+| | Cloud AI | On-Device AI |
 | --- | --- | --- |
 | **Privacy** | Data leaves the phone | Data stays on the phone |
 | **Offline** | Needs a connection | Works anywhere |
@@ -66,14 +66,14 @@ The goal is simple: **help mobile developers ship AI features that work offline,
 
 Most real apps combine both: on-device for fast, private, everyday tasks, and cloud for heavy reasoning.
 
-## 🚀 Latest Updates
+## Latest Updates
 
 The freshest releases of on-device AI runtimes and the latest articles from official blogs and the community.
 
 <!-- NEWS-START -->
 _Last automatic update: 4 December 2026 · [Browse the full archive →](news/README.md)_
 
-### 🤖 Android
+### Android
 
 - [MediaPipe 1.3.0](https://github.com/google-ai-edge/mediapipe/releases/tag/v1.3.0) — MediaPipe Releases · 3 Dec 2026
 - [v0.20.1](https://github.com/google-ai-edge/LiteRT-LM/releases/tag/v0.20.1) — LiteRT-LM Releases · 3 Dec 2026
@@ -82,17 +82,17 @@ _Last automatic update: 4 December 2026 · [Browse the full archive →](news/RE
 - [Offline by Default: Shipping Gemini Nano Features Without a Server](https://dev.to/sivavishnu_r_1ee8971ed42d/offline-by-default-shipping-gemini-nano-features-without-a-server-4di4) — DEV #gemininano · 1 Dec 2026
 - [Building an Offline Food Scanner on Android with Google AI Edge LiteRT and CameraX](https://dev.to/tusharahmed11/building-an-offline-food-scanner-on-android-with-google-ai-edge-litert-and-camerax-1gfc) — DEV #litert · 16 Nov 2026
 
-### 🍎 iOS & Apple
+### iOS & Apple
 
 - [3.33.0](https://github.com/ml-explore/mlx-swift-lm/releases/tag/3.33.0) — MLX Swift LM Releases · 17 Nov 2026
 - [The Newer YOLO Model Had Better mAP. It Counted Sheep Worse.](https://dev.to/toddsullivan/the-newer-yolo-model-had-better-map-it-counted-sheep-worse-1bel) — DEV #coreml · 1 Dec 2026
 
-### 💙 Flutter
+### Flutter
 
 - [Gemma 4 E2B as a whole offline assistant on an 8 GB Android phone: six things we learned](https://dev.to/starc_ai/gemma-4-e2b-as-a-whole-offline-assistant-on-an-8-gb-android-phone-six-things-we-learned-1on6) — DEV #flutter (on-device AI) · 4 Dec 2026
 - [Release v2.8.0](https://github.com/DenisovAV/flutter_edge_ai/releases/tag/v2.8.0) — flutter_gemma Releases · 28 Nov 2026
 
-### 🌐 Cross-Platform Runtimes
+### Cross-Platform Runtimes
 
 - [v0.32.5](https://github.com/ml-explore/mlx/releases/tag/v0.32.5) — MLX Releases · 25 Nov 2026
 - [Running MediaPipe Pose in the browser: what the numbers look like in a real posture coach](https://dev.to/arii/running-mediapipe-pose-in-the-browser-what-the-numbers-look-like-in-a-real-posture-coach-256n) — DEV #mediapipe · 1 Dec 2026
@@ -101,18 +101,18 @@ _Last automatic update: 4 December 2026 · [Browse the full archive →](news/RE
 - [v0.11.1](https://github.com/software-mansion/react-native-executorch/releases/tag/v0.11.1) — React Native ExecuTorch Releases · 19 Nov 2026
 - [On-device LLMs in React Native (2026): Xybrid vs llama.rn vs React Native ExecuTorch](https://dev.to/xybrid/on-device-llms-in-react-native-2026-xybrid-vs-llamarn-vs-react-native-executorch-5612) — DEV #executorch · 14 Nov 2026
 
-### 📘 Articles & Research
+### Articles & Research
 
 - [Welcome Qwen 4: Cutting-edge intelligence on-device](https://huggingface.co/blog/qwen4) — Hugging Face Blog · 4 Dec 2026
 - [From Models to Moments: What Developers Built During ExecuTorch Hackathon](https://pytorch.org/blog/from-models-to-moments-what-developers-built-during-executorch-hackathon/) — PyTorch Blog · 3 Dec 2026
 - [HyperTransport: Amortized Conditioning of T2I Generative Models](https://machinelearning.apple.com/research/hypertransport-amortized-conditioning) — Apple Machine Learning Research · 3 Dec 2026
 <!-- NEWS-END -->
 
-## 📚 News Archive
+## News Archive
 
 Every collected release and article is kept in the [**news archive**](news/README.md), organized by month and category. Nothing gets lost when the list above is refreshed.
 
-## 🧭 Where to Start
+## Where to Start
 
 | I want to… | Android | iOS | Flutter |
 | --- | --- | --- | --- |
@@ -121,7 +121,7 @@ Every collected release and article is kept in the [**news archive**](news/READM
 | Use a built-in system LLM | Gemini Nano | Foundation Models | Platform channels |
 | Run an open LLM locally (Gemma, Llama…) | MediaPipe LLM Inference, llama.cpp | MLX Swift, llama.cpp | `flutter_gemma` |
 
-## 🤖 Android
+## Android
 
 - [Gemini Nano](https://developer.android.com/ai/gemini-nano) — Google's on-device model built into Android
 - [ML Kit](https://developers.google.com/ml-kit) — ready-to-use on-device APIs (text, barcodes, faces, translation)
@@ -129,7 +129,7 @@ Every collected release and article is kept in the [**news archive**](news/READM
 - [MediaPipe Solutions](https://ai.google.dev/edge/mediapipe/solutions/guide) — cross-platform ML tasks, including LLM inference
 - [Google AI Edge Gallery](https://github.com/google-ai-edge/gallery) — official app to try on-device models on your phone
 
-## 🍎 iOS & Apple Platforms
+## iOS & Apple Platforms
 
 - [Apple Machine Learning](https://developer.apple.com/machine-learning/) — Apple's hub for ML on its platforms
 - [Foundation Models](https://developer.apple.com/documentation/foundationmodels) — Apple's on-device LLM framework
@@ -138,7 +138,7 @@ Every collected release and article is kept in the [**news archive**](news/READM
 - [Core ML Tools](https://github.com/apple/coremltools) — convert PyTorch and other models to Core ML
 - [MLX Swift](https://github.com/ml-explore/mlx-swift) — Apple's array framework for ML in Swift
 
-## 💙 Flutter Packages
+## Flutter Packages
 
 - [google_mlkit_text_recognition](https://pub.dev/packages/google_mlkit_text_recognition) — ML Kit text recognition (see the other `google_mlkit_*` packages)
 - [tflite_flutter](https://pub.dev/packages/tflite_flutter) — run LiteRT / TensorFlow Lite models
@@ -146,7 +146,7 @@ Every collected release and article is kept in the [**news archive**](news/READM
 - [onnxruntime](https://pub.dev/packages/onnxruntime) — ONNX Runtime bindings for Flutter
 - [Google ML Kit Flutter](https://github.com/flutter-ml/google_ml_kit_flutter) — the plugin family behind the `google_mlkit_*` packages
 
-## 🌐 Cross-Platform Runtimes
+## Cross-Platform Runtimes
 
 - [llama.cpp](https://github.com/ggml-org/llama.cpp) — run open LLMs on almost any device
 - [ExecuTorch](https://github.com/pytorch/executorch) — PyTorch's on-device inference runtime
@@ -154,19 +154,19 @@ Every collected release and article is kept in the [**news archive**](news/READM
 - [MLC LLM](https://github.com/mlc-ai/mlc-llm) — compile and deploy LLMs natively on phones
 - [MLX](https://github.com/ml-explore/mlx) — Apple's open-source ML framework for Apple silicon
 
-## 🧩 Models for Mobile
+## Models for Mobile
 
 - [Gemma](https://ai.google.dev/gemma) — Google's open models, including small on-device variants
 - [Hugging Face Models](https://huggingface.co/models) — filter by size and format (GGUF, LiteRT, Core ML, ONNX)
 - [Kaggle Models](https://www.kaggle.com/models) — ready-to-use models, many in LiteRT format
 
-## 📘 Learning Resources
+## Learning Resources
 
 - [Google AI Edge](https://ai.google.dev/edge) — official docs for on-device AI on Android, iOS and web
 - [Android AI](https://developer.android.com/ai) — Google's guide to AI features on Android
 - [Apple Machine Learning Research](https://machinelearning.apple.com/) — research and articles from Apple
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! If you know a useful tool, package, model, tutorial or news source for on-device AI, feel free to open an issue or submit a pull request.
 
@@ -177,17 +177,17 @@ Please make sure the resource is:
 - Free or with a clear free tier
 - Safe and actively maintained
 
-## 🔗 Related Projects
+## Related Projects
 
 - [**MobileDevWeekly**](https://github.com/asvpxvivien/MobileDevWeekly-) — a curated news hub for mobile developers (Flutter, Dart, Android, iOS, AI).
 - [**AI Release Radar**](https://github.com/asvpxvivien/AIReleaseRadar) — every new release of the AI tools developers use.
 
-## 📄 License
+## License
 
 This project is licensed under the [MIT License](LICENSE).
 
 <div align="center">
 
-⭐ If this hub helps you ship AI on mobile, consider giving it a star!
+If this hub helps you ship AI on mobile, consider giving it a star!
 
 </div>
