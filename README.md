@@ -71,7 +71,7 @@ Most real apps combine both: on-device for fast, private, everyday tasks, and cl
 The freshest releases of on-device AI runtimes and the latest articles from official blogs and the community.
 
 <!-- NEWS-START -->
-_Last automatic update: 4 December 2026 · [Browse the full archive →](news/README.md)_
+_Last automatic update: 5 December 2026 · [Browse the full archive →](news/README.md)_
 
 ### Android
 
@@ -84,11 +84,11 @@ _Last automatic update: 4 December 2026 · [Browse the full archive →](news/RE
 ### iOS & Apple
 
 - [3.33.0](https://github.com/ml-explore/mlx-swift-lm/releases/tag/3.33.0) — MLX Swift LM Releases · 17 Nov 2026
-- [The Newer YOLO Model Had Better mAP. It Counted Sheep Worse.](https://dev.to/toddsullivan/the-newer-yolo-model-had-better-map-it-counted-sheep-worse-1bel) — DEV #coreml · 1 Dec 2026
+- [Running Real-ESRGAN in Core ML on big images: tiles, seams, memory and ANE vs GPU](https://dev.to/kayabyte/running-real-esrgan-in-core-ml-on-big-images-tiles-seams-memory-and-ane-vs-gpu-414d) — DEV #coreml · 5 Dec 2026
 
 ### Flutter
 
-- [Release v2.8.0](https://github.com/DenisovAV/flutter_edge_ai/releases/tag/v2.8.0) — flutter_gemma Releases · 28 Nov 2026
+- [libany_shim native bundle for any-sync-sdk 0.8.3](https://github.com/DenisovAV/flutter_edge_ai/releases/tag/native-any-v0.8.3) — flutter_gemma Releases · 5 Dec 2026
 
 ### Cross-Platform Runtimes
 
