@@ -101,9 +101,9 @@ _Last automatic update: 5 December 2026 · [Browse the full archive →](news/RE
 
 ### Articles & Research
 
+- [CoRe: Jointly Learning Contextual Representations for Understanding and Generation](https://machinelearning.apple.com/research/core-contextual-representations) — Apple Machine Learning Research · 5 Dec 2026
 - [Welcome Qwen 4: Cutting-edge intelligence on-device](https://huggingface.co/blog/qwen4) — Hugging Face Blog · 4 Dec 2026
 - [From Models to Moments: What Developers Built During ExecuTorch Hackathon](https://pytorch.org/blog/from-models-to-moments-what-developers-built-during-executorch-hackathon/) — PyTorch Blog · 3 Dec 2026
-- [HyperTransport: Amortized Conditioning of T2I Generative Models](https://machinelearning.apple.com/research/hypertransport-amortized-conditioning) — Apple Machine Learning Research · 3 Dec 2026
 <!-- NEWS-END -->
 
 ## News Archive
