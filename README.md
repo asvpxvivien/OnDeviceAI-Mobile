@@ -89,7 +89,6 @@ _Last automatic update: 7 December 2026 · [Browse the full archive →](news/RE
 ### Flutter
 
 - [native-v0.21.0-dev.20261205-a](https://github.com/DenisovAV/flutter_edge_ai/releases/tag/native-v0.21.0-dev.20261205-a) — flutter_gemma Releases · 7 Dec 2026
-- [On-Device Offline RAG in Flutter: Local Knowledge Base, Hybrid Search & Anti-Hallucination](https://dev.to/neurallink/on-device-offline-rag-in-flutter-local-knowledge-base-hybrid-search-anti-hallucination-49mi) — DEV #flutter (on-device AI) · 7 Dec 2026
 
 ### Cross-Platform Runtimes
 
