@@ -71,7 +71,7 @@ Most real apps combine both: on-device for fast, private, everyday tasks, and cl
 The freshest releases of on-device AI runtimes and the latest articles from official blogs and the community.
 
 <!-- NEWS-START -->
-_Last automatic update: 5 December 2026 · [Browse the full archive →](news/README.md)_
+_Last automatic update: 7 December 2026 · [Browse the full archive →](news/README.md)_
 
 ### Android
 
@@ -88,6 +88,7 @@ _Last automatic update: 5 December 2026 · [Browse the full archive →](news/RE
 
 ### Flutter
 
+- [Two Production Flutter Architectures I Shipped: Offline-First P2P Whiteboard/Kanban (Socket.IO) & On-Device Receipt OCR (Cloudflare D1)](https://dev.to/xo_coco_6688/two-production-flutter-architectures-i-shipped-offline-first-p2p-whiteboardkanban-socketio--5ffc) — DEV #flutter (on-device AI) · 7 Dec 2026
 - [libany_shim native bundle for any-sync-sdk 0.8.3](https://github.com/DenisovAV/flutter_edge_ai/releases/tag/native-any-v0.8.3) — flutter_gemma Releases · 5 Dec 2026
 
 ### Cross-Platform Runtimes
