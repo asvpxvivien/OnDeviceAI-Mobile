@@ -88,16 +88,16 @@ _Last automatic update: 7 December 2026 · [Browse the full archive →](news/RE
 
 ### Flutter
 
+- [On-Device Offline RAG in Flutter: Local Knowledge Base, Hybrid Search & Anti-Hallucination](https://dev.to/neurallink/on-device-offline-rag-in-flutter-local-knowledge-base-hybrid-search-anti-hallucination-49mi) — DEV #flutter (on-device AI) · 7 Dec 2026
 - [native-v0.21.0-dev.20261205](https://github.com/DenisovAV/flutter_edge_ai/releases/tag/native-v0.21.0-dev.20261205) — flutter_gemma Releases · 7 Dec 2026
-- [Two Production Flutter Architectures I Shipped: Offline-First P2P Whiteboard/Kanban (Socket.IO) & On-Device Receipt OCR (Cloudflare D1)](https://dev.to/xo_coco_6688/two-production-flutter-architectures-i-shipped-offline-first-p2p-whiteboardkanban-socketio--5ffc) — DEV #flutter (on-device AI) · 7 Dec 2026
 
 ### Cross-Platform Runtimes
 
 - [v0.32.5](https://github.com/ml-explore/mlx/releases/tag/v0.32.5) — MLX Releases · 25 Nov 2026
+- [v1.0.0](https://github.com/software-mansion/react-native-executorch/releases/tag/v1.0.0) — React Native ExecuTorch Releases · 7 Dec 2026
 - [Running MediaPipe Pose in the browser: what the numbers look like in a real posture coach](https://dev.to/arii/running-mediapipe-pose-in-the-browser-what-the-numbers-look-like-in-a-real-posture-coach-256n) — DEV #mediapipe · 1 Dec 2026
 - [v4.3.1](https://github.com/cactus-compute/cactus/releases/tag/v4.3.1) — Cactus Releases · 29 Nov 2026
 - [Microsoft Aion Instruct Is the Free Windows AI Model — How to Run It Today](https://dev.to/shamuddin/microsoft-aion-instruct-is-the-free-windows-ai-model-how-to-run-it-today-4lbf) — DEV #ondeviceai · 29 Nov 2026
-- [v0.11.1](https://github.com/software-mansion/react-native-executorch/releases/tag/v0.11.1) — React Native ExecuTorch Releases · 19 Nov 2026
 - [On-device LLMs in React Native (2026): Xybrid vs llama.rn vs React Native ExecuTorch](https://dev.to/xybrid/on-device-llms-in-react-native-2026-xybrid-vs-llamarn-vs-react-native-executorch-5612) — DEV #executorch · 14 Nov 2026
 
 ### Articles & Research
