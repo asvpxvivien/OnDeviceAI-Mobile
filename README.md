@@ -88,8 +88,8 @@ _Last automatic update: 7 December 2026 · [Browse the full archive →](news/RE
 
 ### Flutter
 
+- [native-v0.21.0-dev.20261205](https://github.com/DenisovAV/flutter_edge_ai/releases/tag/native-v0.21.0-dev.20261205) — flutter_gemma Releases · 7 Dec 2026
 - [Two Production Flutter Architectures I Shipped: Offline-First P2P Whiteboard/Kanban (Socket.IO) & On-Device Receipt OCR (Cloudflare D1)](https://dev.to/xo_coco_6688/two-production-flutter-architectures-i-shipped-offline-first-p2p-whiteboardkanban-socketio--5ffc) — DEV #flutter (on-device AI) · 7 Dec 2026
-- [libany_shim native bundle for any-sync-sdk 0.8.3](https://github.com/DenisovAV/flutter_edge_ai/releases/tag/native-any-v0.8.3) — flutter_gemma Releases · 5 Dec 2026
 
 ### Cross-Platform Runtimes
 
