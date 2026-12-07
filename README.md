@@ -88,21 +88,21 @@ _Last automatic update: 7 December 2026 · [Browse the full archive →](news/RE
 
 ### Flutter
 
+- [native-v0.21.0-dev.20261205-a](https://github.com/DenisovAV/flutter_edge_ai/releases/tag/native-v0.21.0-dev.20261205-a) — flutter_gemma Releases · 7 Dec 2026
 - [On-Device Offline RAG in Flutter: Local Knowledge Base, Hybrid Search & Anti-Hallucination](https://dev.to/neurallink/on-device-offline-rag-in-flutter-local-knowledge-base-hybrid-search-anti-hallucination-49mi) — DEV #flutter (on-device AI) · 7 Dec 2026
-- [native-v0.21.0-dev.20261205](https://github.com/DenisovAV/flutter_edge_ai/releases/tag/native-v0.21.0-dev.20261205) — flutter_gemma Releases · 7 Dec 2026
 
 ### Cross-Platform Runtimes
 
 - [v0.32.5](https://github.com/ml-explore/mlx/releases/tag/v0.32.5) — MLX Releases · 25 Nov 2026
+- [How to measure head height and eye line in a passport photo with MediaPipe](https://dev.to/mohd_saqib_11828b5d0d349a/how-to-measure-head-height-and-eye-line-in-a-passport-photo-with-mediapipe-cb7) — DEV #mediapipe · 7 Dec 2026
+- [Phân tích Cohere Transcribe 2 và bản Nano 450M: Khi ASR mã nguồn mở vượt mặt ElevenLabs Scribe v3 ngay trên thiết bị biên](https://dev.to/tintucai/phan-tich-cohere-transcribe-2-va-ban-nano-450m-khi-asr-ma-nguon-mo-vuot-mat-elevenlabs-scribe-v3-26oo) — DEV #ondeviceai · 7 Dec 2026
 - [v1.0.0](https://github.com/software-mansion/react-native-executorch/releases/tag/v1.0.0) — React Native ExecuTorch Releases · 7 Dec 2026
-- [Running MediaPipe Pose in the browser: what the numbers look like in a real posture coach](https://dev.to/arii/running-mediapipe-pose-in-the-browser-what-the-numbers-look-like-in-a-real-posture-coach-256n) — DEV #mediapipe · 1 Dec 2026
 - [v4.3.1](https://github.com/cactus-compute/cactus/releases/tag/v4.3.1) — Cactus Releases · 29 Nov 2026
-- [Microsoft Aion Instruct Is the Free Windows AI Model — How to Run It Today](https://dev.to/shamuddin/microsoft-aion-instruct-is-the-free-windows-ai-model-how-to-run-it-today-4lbf) — DEV #ondeviceai · 29 Nov 2026
 - [On-device LLMs in React Native (2026): Xybrid vs llama.rn vs React Native ExecuTorch](https://dev.to/xybrid/on-device-llms-in-react-native-2026-xybrid-vs-llamarn-vs-react-native-executorch-5612) — DEV #executorch · 14 Nov 2026
 
 ### Articles & Research
 
-- [CoRe: Jointly Learning Contextual Representations for Understanding and Generation](https://machinelearning.apple.com/research/core-contextual-representations) — Apple Machine Learning Research · 5 Dec 2026
+- [Rubrics as Privileged Information for Open-Ended Generation](https://machinelearning.apple.com/research/rubrics-privileged-information) — Apple Machine Learning Research · 7 Dec 2026
 - [Welcome Qwen 4: Cutting-edge intelligence on-device](https://huggingface.co/blog/qwen4) — Hugging Face Blog · 4 Dec 2026
 - [From Models to Moments: What Developers Built During ExecuTorch Hackathon](https://pytorch.org/blog/from-models-to-moments-what-developers-built-during-executorch-hackathon/) — PyTorch Blog · 3 Dec 2026
 <!-- NEWS-END -->
