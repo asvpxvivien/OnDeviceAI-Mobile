@@ -71,18 +71,19 @@ Most real apps combine both: on-device for fast, private, everyday tasks, and cl
 The freshest releases of on-device AI runtimes and the latest articles from official blogs and the community.
 
 <!-- NEWS-START -->
-_Last automatic update: 7 December 2026 · [Browse the full archive →](news/README.md)_
+_Last automatic update: 8 December 2026 · [Browse the full archive →](news/README.md)_
 
 ### Android
 
+- [v0.20.1](https://github.com/google-ai-edge/LiteRT-LM/releases/tag/v0.20.1) — LiteRT-LM Releases · 7 Dec 2026
 - [LiteRT Quantizer 0.12.0](https://github.com/google-ai-edge/LiteRT/releases/tag/litert-quantizer-v0.12.0) — LiteRT Releases · 4 Dec 2026
 - [MediaPipe 1.3.0](https://github.com/google-ai-edge/mediapipe/releases/tag/v1.3.0) — MediaPipe Releases · 3 Dec 2026
-- [v0.20.1](https://github.com/google-ai-edge/LiteRT-LM/releases/tag/v0.20.1) — LiteRT-LM Releases · 3 Dec 2026
 - [Offline by Default: Shipping Gemini Nano Features Without a Server](https://dev.to/sivavishnu_r_1ee8971ed42d/offline-by-default-shipping-gemini-nano-features-without-a-server-4di4) — DEV #gemininano · 1 Dec 2026
 - [Building an Offline Food Scanner on Android with Google AI Edge LiteRT and CameraX](https://dev.to/tusharahmed11/building-an-offline-food-scanner-on-android-with-google-ai-edge-litert-and-camerax-1gfc) — DEV #litert · 16 Nov 2026
 
 ### iOS & Apple
 
+- [0.33.1](https://github.com/ml-explore/mlx-swift/releases/tag/0.33.1) — MLX Swift Releases · 7 Dec 2026
 - [3.33.0](https://github.com/ml-explore/mlx-swift-lm/releases/tag/3.33.0) — MLX Swift LM Releases · 17 Nov 2026
 - [Running Real-ESRGAN in Core ML on big images: tiles, seams, memory and ANE vs GPU](https://dev.to/kayabyte/running-real-esrgan-in-core-ml-on-big-images-tiles-seams-memory-and-ane-vs-gpu-414d) — DEV #coreml · 5 Dec 2026
 
