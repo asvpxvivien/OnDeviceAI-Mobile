@@ -90,6 +90,7 @@ _Last automatic update: 9 December 2026 · [Browse the full archive →](news/RE
 
 ### Flutter
 
+- [Face recognition in a Flutter or React Native app: on-device SDK or cloud API?](https://dev.to/sightradar/face-recognition-in-a-flutter-or-react-native-app-on-device-sdk-or-cloud-api-5gk7) — DEV #flutter (on-device AI) · 9 Dec 2026
 - [native-v0.21.0-dev.20261205-a](https://github.com/DenisovAV/flutter_edge_ai/releases/tag/native-v0.21.0-dev.20261205-a) — flutter_gemma Releases · 7 Dec 2026
 
 ### Cross-Platform Runtimes
