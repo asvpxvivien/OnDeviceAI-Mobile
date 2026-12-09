@@ -71,13 +71,13 @@ Most real apps combine both: on-device for fast, private, everyday tasks, and cl
 The freshest releases of on-device AI runtimes and the latest articles from official blogs and the community.
 
 <!-- NEWS-START -->
-_Last automatic update: 8 December 2026 · [Browse the full archive →](news/README.md)_
+_Last automatic update: 9 December 2026 · [Browse the full archive →](news/README.md)_
 
 ### Android
 
+- [v0.20.2: Merge pull request #5006 from google-ai-edge/fix-v0.20.1-metal-buffers](https://github.com/google-ai-edge/LiteRT-LM/releases/tag/v0.20.2) — LiteRT-LM Releases · 9 Dec 2026
 - [1.0.24](https://github.com/google-ai-edge/gallery/releases/tag/1.0.24) — AI Edge Gallery Releases · 8 Dec 2026
 - [Fast, trusted calibrated on-device decisions with the new ML Kit Decisions API](https://developer.android.com/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api) — Android Developers Blog · 8 Dec 2026
-- [v0.20.1](https://github.com/google-ai-edge/LiteRT-LM/releases/tag/v0.20.1) — LiteRT-LM Releases · 7 Dec 2026
 - [LiteRT Quantizer 0.12.0](https://github.com/google-ai-edge/LiteRT/releases/tag/litert-quantizer-v0.12.0) — LiteRT Releases · 4 Dec 2026
 - [Offline by Default: Shipping Gemini Nano Features Without a Server](https://dev.to/sivavishnu_r_1ee8971ed42d/offline-by-default-shipping-gemini-nano-features-without-a-server-4di4) — DEV #gemininano · 1 Dec 2026
 - [Building an Offline Food Scanner on Android with Google AI Edge LiteRT and CameraX](https://dev.to/tusharahmed11/building-an-offline-food-scanner-on-android-with-google-ai-edge-litert-and-camerax-1gfc) — DEV #litert · 16 Nov 2026
