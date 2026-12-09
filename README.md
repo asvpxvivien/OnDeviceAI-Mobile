@@ -75,7 +75,7 @@ _Last automatic update: 9 December 2026 · [Browse the full archive →](news/RE
 
 ### Android
 
-- [v0.20.2: Merge pull request #5006 from google-ai-edge/fix-v0.20.1-metal-buffers](https://github.com/google-ai-edge/LiteRT-LM/releases/tag/v0.20.2) — LiteRT-LM Releases · 9 Dec 2026
+- [v0.20.2](https://github.com/google-ai-edge/LiteRT-LM/releases/tag/v0.20.2) — LiteRT-LM Releases · 9 Dec 2026
 - [1.0.24](https://github.com/google-ai-edge/gallery/releases/tag/1.0.24) — AI Edge Gallery Releases · 8 Dec 2026
 - [Fast, trusted calibrated on-device decisions with the new ML Kit Decisions API](https://developer.android.com/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api) — Android Developers Blog · 8 Dec 2026
 - [LiteRT Quantizer 0.12.0](https://github.com/google-ai-edge/LiteRT/releases/tag/litert-quantizer-v0.12.0) — LiteRT Releases · 4 Dec 2026
@@ -90,7 +90,6 @@ _Last automatic update: 9 December 2026 · [Browse the full archive →](news/RE
 
 ### Flutter
 
-- [Face recognition in a Flutter or React Native app: on-device SDK or cloud API?](https://dev.to/sightradar/face-recognition-in-a-flutter-or-react-native-app-on-device-sdk-or-cloud-api-5gk7) — DEV #flutter (on-device AI) · 9 Dec 2026
 - [native-v0.21.0-dev.20261205-a](https://github.com/DenisovAV/flutter_edge_ai/releases/tag/native-v0.21.0-dev.20261205-a) — flutter_gemma Releases · 7 Dec 2026
 
 ### Cross-Platform Runtimes
