@@ -90,7 +90,7 @@ _Last automatic update: 10 December 2026 · [Browse the full archive →](news/R
 
 ### Flutter
 
-- [native-v0.21.0-dev.20261205-a](https://github.com/DenisovAV/flutter_edge_ai/releases/tag/native-v0.21.0-dev.20261205-a) — flutter_gemma Releases · 7 Dec 2026
+- [ONNX Runtime GenAI 0.20.0 for Android with guidance (native-onnx-genai-v0.20.0-b)](https://github.com/DenisovAV/flutter_edge_ai/releases/tag/native-onnx-genai-v0.20.0-b) — flutter_gemma Releases · 10 Dec 2026
 
 ### Cross-Platform Runtimes
 
@@ -104,7 +104,7 @@ _Last automatic update: 10 December 2026 · [Browse the full archive →](news/R
 ### Articles & Research
 
 - [QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU](https://huggingface.co/blog/qvac/transcribepsy2) — Hugging Face Blog · 10 Dec 2026
-- [AI Agents Need Persistent Awareness, Not Just External Memory](https://machinelearning.apple.com/research/persistent-awareness-external-memory) — Apple Machine Learning Research · 9 Dec 2026
+- [A Unified Framework for Probability Estimation of Data-Dependent Events](https://machinelearning.apple.com/research/unified-framework-probability-estimation) — Apple Machine Learning Research · 10 Dec 2026
 - [From Models to Moments: What Developers Built During ExecuTorch Hackathon](https://pytorch.org/blog/from-models-to-moments-what-developers-built-during-executorch-hackathon/) — PyTorch Blog · 3 Dec 2026
 <!-- NEWS-END -->
 
