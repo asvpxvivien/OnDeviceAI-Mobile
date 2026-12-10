@@ -71,7 +71,7 @@ Most real apps combine both: on-device for fast, private, everyday tasks, and cl
 The freshest releases of on-device AI runtimes and the latest articles from official blogs and the community.
 
 <!-- NEWS-START -->
-_Last automatic update: 9 December 2026 · [Browse the full archive →](news/README.md)_
+_Last automatic update: 10 December 2026 · [Browse the full archive →](news/README.md)_
 
 ### Android
 
@@ -103,7 +103,7 @@ _Last automatic update: 9 December 2026 · [Browse the full archive →](news/RE
 
 ### Articles & Research
 
-- [Rubrics as Privileged Information for Open-Ended Generation](https://machinelearning.apple.com/research/rubrics-privileged-information) — Apple Machine Learning Research · 7 Dec 2026
+- [AI Agents Need Persistent Awareness, Not Just External Memory](https://machinelearning.apple.com/research/persistent-awareness-external-memory) — Apple Machine Learning Research · 9 Dec 2026
 - [Welcome Qwen 4: Cutting-edge intelligence on-device](https://huggingface.co/blog/qwen4) — Hugging Face Blog · 4 Dec 2026
 - [From Models to Moments: What Developers Built During ExecuTorch Hackathon](https://pytorch.org/blog/from-models-to-moments-what-developers-built-during-executorch-hackathon/) — PyTorch Blog · 3 Dec 2026
 <!-- NEWS-END -->
