@@ -95,7 +95,7 @@ _Last automatic update: 12 December 2026 · [Browse the full archive →](news/R
 ### Cross-Platform Runtimes
 
 - [v0.32.5](https://github.com/ml-explore/mlx/releases/tag/v0.32.5) — MLX Releases · 25 Nov 2026
-- [How to measure head height and eye line in a passport photo with MediaPipe](https://dev.to/mohd_saqib_11828b5d0d349a/how-to-measure-head-height-and-eye-line-in-a-passport-photo-with-mediapipe-cb7) — DEV #mediapipe · 7 Dec 2026
+- [Estimating Perceived Facial Age & Symmetry in Browser WebAssembly Without Uploading User Photos](https://dev.to/shuangge/estimating-perceived-facial-age-symmetry-in-browser-webassembly-without-uploading-user-photos-34o0) — DEV #mediapipe · 12 Dec 2026
 - [Phân tích Cohere Transcribe 2 và bản Nano 450M: Khi ASR mã nguồn mở vượt mặt ElevenLabs Scribe v3 ngay trên thiết bị biên](https://dev.to/tintucai/phan-tich-cohere-transcribe-2-va-ban-nano-450m-khi-asr-ma-nguon-mo-vuot-mat-elevenlabs-scribe-v3-26oo) — DEV #ondeviceai · 7 Dec 2026
 - [v1.0.0](https://github.com/software-mansion/react-native-executorch/releases/tag/v1.0.0) — React Native ExecuTorch Releases · 7 Dec 2026
 - [v4.3.1](https://github.com/cactus-compute/cactus/releases/tag/v4.3.1) — Cactus Releases · 29 Nov 2026
