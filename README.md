@@ -90,7 +90,7 @@ _Last automatic update: 12 December 2026 · [Browse the full archive →](news/R
 
 ### Flutter
 
-- [ONNX Runtime GenAI 0.20.0 for Android with guidance (native-onnx-genai-v0.20.0-b)](https://github.com/DenisovAV/flutter_edge_ai/releases/tag/native-onnx-genai-v0.20.0-b) — flutter_gemma Releases · 10 Dec 2026
+- [native-v0.21.0-dev.20261211](https://github.com/DenisovAV/flutter_edge_ai/releases/tag/native-v0.21.0-dev.20261211) — flutter_gemma Releases · 12 Dec 2026
 
 ### Cross-Platform Runtimes
 
