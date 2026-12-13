@@ -71,7 +71,7 @@ Most real apps combine both: on-device for fast, private, everyday tasks, and cl
 The freshest releases of on-device AI runtimes and the latest articles from official blogs and the community.
 
 <!-- NEWS-START -->
-_Last automatic update: 12 December 2026 · [Browse the full archive →](news/README.md)_
+_Last automatic update: 13 December 2026 · [Browse the full archive →](news/README.md)_
 
 ### Android
 
@@ -86,7 +86,7 @@ _Last automatic update: 12 December 2026 · [Browse the full archive →](news/R
 
 - [0.33.1](https://github.com/ml-explore/mlx-swift/releases/tag/0.33.1) — MLX Swift Releases · 7 Dec 2026
 - [3.33.0](https://github.com/ml-explore/mlx-swift-lm/releases/tag/3.33.0) — MLX Swift LM Releases · 17 Nov 2026
-- [Running Real-ESRGAN in Core ML on big images: tiles, seams, memory and ANE vs GPU](https://dev.to/kayabyte/running-real-esrgan-in-core-ml-on-big-images-tiles-seams-memory-and-ane-vs-gpu-414d) — DEV #coreml · 5 Dec 2026
+- [Open-vocabulary detection on an iPhone](https://dev.to/ry_yoshida/open-vocabulary-detection-on-an-iphone-gbk) — DEV #coreml · 13 Dec 2026
 
 ### Flutter
 
