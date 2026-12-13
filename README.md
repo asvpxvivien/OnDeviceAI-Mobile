@@ -90,6 +90,7 @@ _Last automatic update: 13 December 2026 · [Browse the full archive →](news/R
 
 ### Flutter
 
+- [JNI NewByteArray called with pending exception: a MediaPipe context overflow aborts the blocking path](https://dev.to/ghon4/jni-newbytearray-called-with-pending-exception-a-mediapipe-context-overflow-aborts-the-blocking-2060) — DEV #flutter (on-device AI) · 13 Dec 2026
 - [native-v0.21.0-dev.20261211](https://github.com/DenisovAV/flutter_edge_ai/releases/tag/native-v0.21.0-dev.20261211) — flutter_gemma Releases · 12 Dec 2026
 
 ### Cross-Platform Runtimes
