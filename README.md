@@ -71,7 +71,7 @@ Most real apps combine both: on-device for fast, private, everyday tasks, and cl
 The freshest releases of on-device AI runtimes and the latest articles from official blogs and the community.
 
 <!-- NEWS-START -->
-_Last automatic update: 13 December 2026 · [Browse the full archive →](news/README.md)_
+_Last automatic update: 14 December 2026 · [Browse the full archive →](news/README.md)_
 
 ### Android
 
@@ -96,11 +96,10 @@ _Last automatic update: 13 December 2026 · [Browse the full archive →](news/R
 ### Cross-Platform Runtimes
 
 - [v0.32.5](https://github.com/ml-explore/mlx/releases/tag/v0.32.5) — MLX Releases · 25 Nov 2026
-- [Estimating Perceived Facial Age & Symmetry in Browser WebAssembly Without Uploading User Photos](https://dev.to/shuangge/estimating-perceived-facial-age-symmetry-in-browser-webassembly-without-uploading-user-photos-34o0) — DEV #mediapipe · 12 Dec 2026
+- [From One Photo or a Video to a 3D Figure's Pose, Then Asking Physics "Can It Stand?": Solving MediaPipe's 33 Landmarks Inside Joint Ranges](https://dev.to/masaya_oka/from-one-photo-or-a-video-to-a-3d-figures-pose-then-asking-physics-can-it-stand-solving-p2j) — DEV #mediapipe · 13 Dec 2026
 - [Phân tích Cohere Transcribe 2 và bản Nano 450M: Khi ASR mã nguồn mở vượt mặt ElevenLabs Scribe v3 ngay trên thiết bị biên](https://dev.to/tintucai/phan-tich-cohere-transcribe-2-va-ban-nano-450m-khi-asr-ma-nguon-mo-vuot-mat-elevenlabs-scribe-v3-26oo) — DEV #ondeviceai · 7 Dec 2026
 - [v1.0.0](https://github.com/software-mansion/react-native-executorch/releases/tag/v1.0.0) — React Native ExecuTorch Releases · 7 Dec 2026
 - [v4.3.1](https://github.com/cactus-compute/cactus/releases/tag/v4.3.1) — Cactus Releases · 29 Nov 2026
-- [On-device LLMs in React Native (2026): Xybrid vs llama.rn vs React Native ExecuTorch](https://dev.to/xybrid/on-device-llms-in-react-native-2026-xybrid-vs-llamarn-vs-react-native-executorch-5612) — DEV #executorch · 14 Nov 2026
 
 ### Articles & Research
 
