@@ -90,7 +90,7 @@ _Last automatic update: 15 December 2026 · [Browse the full archive →](news/R
 
 ### Flutter
 
-- [native-v0.21.0-dev.20261211](https://github.com/DenisovAV/flutter_edge_ai/releases/tag/native-v0.21.0-dev.20261211) — flutter_gemma Releases · 12 Dec 2026
+- [native-v0.21.0-dev.20261214](https://github.com/DenisovAV/flutter_edge_ai/releases/tag/native-v0.21.0-dev.20261214) — flutter_gemma Releases · 15 Dec 2026
 
 ### Cross-Platform Runtimes
 
