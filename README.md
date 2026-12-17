@@ -75,8 +75,8 @@ _Last automatic update: 17 December 2026 · [Browse the full archive →](news/R
 
 ### Android
 
+- [v2.5.0](https://github.com/google-ai-edge/LiteRT/releases/tag/v2.5.0) — LiteRT Releases · 17 Dec 2026
 - [MediaPipe 1.4.0](https://github.com/google-ai-edge/mediapipe/releases/tag/v1.4.0) — MediaPipe Releases · 11 Dec 2026
-- [v2.4.2](https://github.com/google-ai-edge/LiteRT/releases/tag/v2.4.2) — LiteRT Releases · 11 Dec 2026
 - [v0.11.1](https://github.com/google-ai-edge/litert-torch/releases/tag/v0.11.1) — LiteRT Torch Releases · 11 Dec 2026
 - [v0.20.2](https://github.com/google-ai-edge/LiteRT-LM/releases/tag/v0.20.2) — LiteRT-LM Releases · 9 Dec 2026
 - [Federis Edge: private, secure AI that runs inside your Android and iOS app](https://dev.to/federis-ai/federis-edge-private-secure-ai-that-runs-inside-your-android-and-ios-app-1k50) — DEV #litert · 10 Dec 2026
