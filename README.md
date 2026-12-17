@@ -71,7 +71,7 @@ Most real apps combine both: on-device for fast, private, everyday tasks, and cl
 The freshest releases of on-device AI runtimes and the latest articles from official blogs and the community.
 
 <!-- NEWS-START -->
-_Last automatic update: 15 December 2026 · [Browse the full archive →](news/README.md)_
+_Last automatic update: 17 December 2026 · [Browse the full archive →](news/README.md)_
 
 ### Android
 
@@ -102,8 +102,8 @@ _Last automatic update: 15 December 2026 · [Browse the full archive →](news/R
 
 ### Articles & Research
 
+- [PhotoPeel: Decomposing Photos into Multiple Layers](https://machinelearning.apple.com/research/photopeel-layer-decomposition) — Apple Machine Learning Research · 16 Dec 2026
 - [QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU](https://huggingface.co/blog/qvac/transcribepsy2) — Hugging Face Blog · 10 Dec 2026
-- [A Unified Framework for Probability Estimation of Data-Dependent Events](https://machinelearning.apple.com/research/unified-framework-probability-estimation) — Apple Machine Learning Research · 10 Dec 2026
 - [From Models to Moments: What Developers Built During ExecuTorch Hackathon](https://pytorch.org/blog/from-models-to-moments-what-developers-built-during-executorch-hackathon/) — PyTorch Blog · 3 Dec 2026
 <!-- NEWS-END -->
 
