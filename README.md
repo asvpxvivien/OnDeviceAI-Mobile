@@ -75,10 +75,10 @@ _Last automatic update: 18 December 2026 · [Browse the full archive →](news/R
 
 ### Android
 
+- [v1.5.0](https://github.com/google-ai-edge/mediapipe/releases/tag/v1.5.0) — MediaPipe Releases · 18 Dec 2026
 - [v0.21.0](https://github.com/google-ai-edge/LiteRT-LM/releases/tag/v0.21.0) — LiteRT-LM Releases · 17 Dec 2026
 - [1.0.25](https://github.com/google-ai-edge/gallery/releases/tag/1.0.25) — AI Edge Gallery Releases · 17 Dec 2026
 - [v2.5.0](https://github.com/google-ai-edge/LiteRT/releases/tag/v2.5.0) — LiteRT Releases · 17 Dec 2026
-- [MediaPipe 1.4.0](https://github.com/google-ai-edge/mediapipe/releases/tag/v1.4.0) — MediaPipe Releases · 11 Dec 2026
 - [Federis Edge: private, secure AI that runs inside your Android and iOS app](https://dev.to/federis-ai/federis-edge-private-secure-ai-that-runs-inside-your-android-and-ios-app-1k50) — DEV #litert · 10 Dec 2026
 - [Offline by Default: Shipping Gemini Nano Features Without a Server](https://dev.to/sivavishnu_r_1ee8971ed42d/offline-by-default-shipping-gemini-nano-features-without-a-server-4di4) — DEV #gemininano · 1 Dec 2026
 
@@ -102,7 +102,7 @@ _Last automatic update: 18 December 2026 · [Browse the full archive →](news/R
 
 ### Articles & Research
 
-- [Where Taste Meets Intent: Relevance-Gated Personalization for Apple Music Search](https://machinelearning.apple.com/research/relevance-gated-personalization) — Apple Machine Learning Research · 17 Dec 2026
+- [Scaling Laws for Speech-Only Language Models](https://machinelearning.apple.com/research/scaling-laws-speech-models) — Apple Machine Learning Research · 18 Dec 2026
 - [QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU](https://huggingface.co/blog/qvac/transcribepsy2) — Hugging Face Blog · 10 Dec 2026
 - [From Models to Moments: What Developers Built During ExecuTorch Hackathon](https://pytorch.org/blog/from-models-to-moments-what-developers-built-during-executorch-hackathon/) — PyTorch Blog · 3 Dec 2026
 <!-- NEWS-END -->
