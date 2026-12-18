@@ -85,6 +85,7 @@ _Last automatic update: 18 December 2026 · [Browse the full archive →](news/R
 ### iOS & Apple
 
 - [0.33.1](https://github.com/ml-explore/mlx-swift/releases/tag/0.33.1) — MLX Swift Releases · 7 Dec 2026
+- [v1.2.0](https://github.com/argmaxinc/argmax-oss-swift/releases/tag/v1.2.0) — WhisperKit Releases · 18 Dec 2026
 - [Open-vocabulary detection on an iPhone](https://dev.to/ry_yoshida/open-vocabulary-detection-on-an-iphone-gbk) — DEV #coreml · 13 Dec 2026
 
 ### Flutter
