@@ -94,7 +94,7 @@ _Last automatic update: 18 December 2026 · [Browse the full archive →](news/R
 
 ### Cross-Platform Runtimes
 
-- [v0.32.5](https://github.com/ml-explore/mlx/releases/tag/v0.32.5) — MLX Releases · 25 Nov 2026
+- [v0.33.0](https://github.com/ml-explore/mlx/releases/tag/v0.33.0) — MLX Releases · 18 Dec 2026
 - [AI PC Explained: Is It Really AI, or Just Marketing? Understanding the NPU Behind the AI Revolution](https://dev.to/abinashbordoloi/ai-pc-explained-is-it-really-ai-or-just-marketing-understanding-the-npu-behind-the-ai-revolution-hm5) — DEV #ondeviceai · 17 Dec 2026
 - [Measuring Pose Changes, Face Drift, and Outfit Colour in Python with MediaPipe](https://dev.to/jacobpark/measuring-pose-changes-face-drift-and-outfit-colour-in-python-with-mediapipe-28if) — DEV #mediapipe · 15 Dec 2026
 - [v1.0.0](https://github.com/software-mansion/react-native-executorch/releases/tag/v1.0.0) — React Native ExecuTorch Releases · 7 Dec 2026
