@@ -90,6 +90,7 @@ _Last automatic update: 20 December 2026 · [Browse the full archive →](news/R
 
 ### Flutter
 
+- [Why Live ML Kit OCR Overlays Flicker in Flutter (and How to Stabilize Them in Pure Dart)](https://dev.to/silentshade_01/why-live-ml-kit-ocr-overlays-flicker-in-flutter-and-how-to-stabilize-them-in-pure-dart-42op) — DEV #flutter (on-device AI) · 20 Dec 2026
 - [native-v0.21.0-dev.20261214](https://github.com/DenisovAV/flutter_edge_ai/releases/tag/native-v0.21.0-dev.20261214) — flutter_gemma Releases · 15 Dec 2026
 
 ### Cross-Platform Runtimes
