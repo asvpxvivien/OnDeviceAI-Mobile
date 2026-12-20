@@ -90,7 +90,6 @@ _Last automatic update: 20 December 2026 · [Browse the full archive →](news/R
 
 ### Flutter
 
-- [Why I Built a 100% On-Device Location Reminder + Shift Calendar App for Android (No Account, No Server)](https://dev.to/placealert/why-i-built-a-100-on-device-location-reminder-shift-calendar-app-for-android-no-account-no-594i) — DEV #flutter (on-device AI) · 19 Dec 2026
 - [native-v0.21.0-dev.20261214](https://github.com/DenisovAV/flutter_edge_ai/releases/tag/native-v0.21.0-dev.20261214) — flutter_gemma Releases · 15 Dec 2026
 
 ### Cross-Platform Runtimes
