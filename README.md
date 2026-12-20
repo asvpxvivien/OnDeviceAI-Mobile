@@ -71,7 +71,7 @@ Most real apps combine both: on-device for fast, private, everyday tasks, and cl
 The freshest releases of on-device AI runtimes and the latest articles from official blogs and the community.
 
 <!-- NEWS-START -->
-_Last automatic update: 19 December 2026 · [Browse the full archive →](news/README.md)_
+_Last automatic update: 20 December 2026 · [Browse the full archive →](news/README.md)_
 
 ### Android
 
@@ -96,7 +96,7 @@ _Last automatic update: 19 December 2026 · [Browse the full archive →](news/R
 ### Cross-Platform Runtimes
 
 - [v0.33.0](https://github.com/ml-explore/mlx/releases/tag/v0.33.0) — MLX Releases · 18 Dec 2026
-- [v4.3.2](https://github.com/cactus-compute/cactus/releases/tag/v4.3.2) — Cactus Releases · 19 Dec 2026
+- [v4.4.0: Set the version to 4.4.0](https://github.com/cactus-compute/cactus/releases/tag/v4.4.0) — Cactus Releases · 20 Dec 2026
 - [AI PC Explained: Is It Really AI, or Just Marketing? Understanding the NPU Behind the AI Revolution](https://dev.to/abinashbordoloi/ai-pc-explained-is-it-really-ai-or-just-marketing-understanding-the-npu-behind-the-ai-revolution-hm5) — DEV #ondeviceai · 17 Dec 2026
 - [Measuring Pose Changes, Face Drift, and Outfit Colour in Python with MediaPipe](https://dev.to/jacobpark/measuring-pose-changes-face-drift-and-outfit-colour-in-python-with-mediapipe-28if) — DEV #mediapipe · 15 Dec 2026
 - [v1.0.0](https://github.com/software-mansion/react-native-executorch/releases/tag/v1.0.0) — React Native ExecuTorch Releases · 7 Dec 2026
