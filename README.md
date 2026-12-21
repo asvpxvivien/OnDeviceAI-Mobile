@@ -71,7 +71,7 @@ Most real apps combine both: on-device for fast, private, everyday tasks, and cl
 The freshest releases of on-device AI runtimes and the latest articles from official blogs and the community.
 
 <!-- NEWS-START -->
-_Last automatic update: 20 December 2026 · [Browse the full archive →](news/README.md)_
+_Last automatic update: 21 December 2026 · [Browse the full archive →](news/README.md)_
 
 ### Android
 
@@ -90,7 +90,6 @@ _Last automatic update: 20 December 2026 · [Browse the full archive →](news/R
 
 ### Flutter
 
-- [Why Live ML Kit OCR Overlays Flicker in Flutter (and How to Stabilize Them in Pure Dart)](https://dev.to/silentshade_01/why-live-ml-kit-ocr-overlays-flicker-in-flutter-and-how-to-stabilize-them-in-pure-dart-42op) — DEV #flutter (on-device AI) · 20 Dec 2026
 - [native-v0.21.0-dev.20261214](https://github.com/DenisovAV/flutter_edge_ai/releases/tag/native-v0.21.0-dev.20261214) — flutter_gemma Releases · 15 Dec 2026
 
 ### Cross-Platform Runtimes
@@ -105,7 +104,6 @@ _Last automatic update: 20 December 2026 · [Browse the full archive →](news/R
 
 - [Scaling Laws for Speech-Only Language Models](https://machinelearning.apple.com/research/scaling-laws-speech-models) — Apple Machine Learning Research · 18 Dec 2026
 - [QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU](https://huggingface.co/blog/qvac/transcribepsy2) — Hugging Face Blog · 10 Dec 2026
-- [From Models to Moments: What Developers Built During ExecuTorch Hackathon](https://pytorch.org/blog/from-models-to-moments-what-developers-built-during-executorch-hackathon/) — PyTorch Blog · 3 Dec 2026
 <!-- NEWS-END -->
 
 ## News Archive
