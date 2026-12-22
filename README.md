@@ -102,7 +102,7 @@ _Last automatic update: 22 December 2026 · [Browse the full archive →](news/R
 
 ### Articles & Research
 
-- [Scaling Laws for Speech-Only Language Models](https://machinelearning.apple.com/research/scaling-laws-speech-models) — Apple Machine Learning Research · 18 Dec 2026
+- [It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning](https://machinelearning.apple.com/research/co-evolving-generative-retriever) — Apple Machine Learning Research · 22 Dec 2026
 - [QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU](https://huggingface.co/blog/qvac/transcribepsy2) — Hugging Face Blog · 10 Dec 2026
 <!-- NEWS-END -->
 
