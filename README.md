@@ -75,10 +75,10 @@ _Last automatic update: 22 December 2026 · [Browse the full archive →](news/R
 
 ### Android
 
+- [v0.12.0](https://github.com/google-ai-edge/litert-torch/releases/tag/v0.12.0) — LiteRT Torch Releases · 22 Dec 2026
 - [LiteRT Quantizer 0.13.0](https://github.com/google-ai-edge/LiteRT/releases/tag/litert-quantizer-v0.13.0) — LiteRT Releases · 18 Dec 2026
 - [v1.5.0](https://github.com/google-ai-edge/mediapipe/releases/tag/v1.5.0) — MediaPipe Releases · 18 Dec 2026
 - [v0.21.0](https://github.com/google-ai-edge/LiteRT-LM/releases/tag/v0.21.0) — LiteRT-LM Releases · 17 Dec 2026
-- [1.0.25](https://github.com/google-ai-edge/gallery/releases/tag/1.0.25) — AI Edge Gallery Releases · 17 Dec 2026
 - [Federis Edge: private, secure AI that runs inside your Android and iOS app](https://dev.to/federis-ai/federis-edge-private-secure-ai-that-runs-inside-your-android-and-ios-app-1k50) — DEV #litert · 10 Dec 2026
 - [Offline by Default: Shipping Gemini Nano Features Without a Server](https://dev.to/sivavishnu_r_1ee8971ed42d/offline-by-default-shipping-gemini-nano-features-without-a-server-4di4) — DEV #gemininano · 1 Dec 2026
 
