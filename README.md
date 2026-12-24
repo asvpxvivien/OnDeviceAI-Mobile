@@ -71,7 +71,7 @@ Most real apps combine both: on-device for fast, private, everyday tasks, and cl
 The freshest releases of on-device AI runtimes and the latest articles from official blogs and the community.
 
 <!-- NEWS-START -->
-_Last automatic update: 23 December 2026 · [Browse the full archive →](news/README.md)_
+_Last automatic update: 24 December 2026 · [Browse the full archive →](news/README.md)_
 
 ### Android
 
@@ -90,7 +90,7 @@ _Last automatic update: 23 December 2026 · [Browse the full archive →](news/R
 
 ### Flutter
 
-- [Flutter Vector Database ToStore: Building AI Agent Memory & On-Device RAG (Unified Data Engine)](https://dev.to/mila_cole_rae/flutter-vector-database-tostore-building-ai-agent-memory-on-device-rag-unified-data-engine-304e) — DEV #flutter (on-device AI) · 23 Dec 2026
+- [Server-held vs on-device: two ways to build a family estate vault](https://dev.to/anitrai011/server-held-vs-on-device-two-ways-to-build-a-family-estate-vault-5do9) — DEV #flutter (on-device AI) · 24 Dec 2026
 - [native-v0.21.0-dev.20261214](https://github.com/DenisovAV/flutter_edge_ai/releases/tag/native-v0.21.0-dev.20261214) — flutter_gemma Releases · 15 Dec 2026
 
 ### Cross-Platform Runtimes
