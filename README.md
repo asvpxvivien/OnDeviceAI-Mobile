@@ -95,8 +95,8 @@ _Last automatic update: 25 December 2026 · [Browse the full archive →](news/R
 ### Cross-Platform Runtimes
 
 - [v0.33.0](https://github.com/ml-explore/mlx/releases/tag/v0.33.0) — MLX Releases · 22 Dec 2026
+- [KINORA: Local-First AI Fitness, On-Device Pose Coach & Calisthenics Platform (Web + Android)](https://dev.to/gauravchaudhary76/kinora-local-first-ai-fitness-on-device-pose-coach-calisthenics-platform-web-android-1mjl) — DEV #mediapipe · 25 Dec 2026
 - [v4.4.1](https://github.com/cactus-compute/cactus/releases/tag/v4.4.1) — Cactus Releases · 23 Dec 2026
-- [Keep Your On-Device AI on Topic: Client-Side Guardrails with MediaPipe & Gemma](https://dev.to/gde/keep-your-on-device-ai-on-topic-client-side-guardrails-with-mediapipe-gemma-37pl) — DEV #mediapipe · 21 Dec 2026
 - [AI PC Explained: Is It Really AI, or Just Marketing? Understanding the NPU Behind the AI Revolution](https://dev.to/abinashbordoloi/ai-pc-explained-is-it-really-ai-or-just-marketing-understanding-the-npu-behind-the-ai-revolution-hm5) — DEV #ondeviceai · 17 Dec 2026
 - [v1.0.0](https://github.com/software-mansion/react-native-executorch/releases/tag/v1.0.0) — React Native ExecuTorch Releases · 7 Dec 2026
 
