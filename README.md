@@ -90,6 +90,7 @@ _Last automatic update: 26 December 2026 · [Browse the full archive →](news/R
 
 ### Flutter
 
+- [Flutter Neural Sparse Vector Search with ToStore: SPLADE, Hybrid Search & On-Device RAG](https://dev.to/patrick_henry_page/flutter-neural-sparse-vector-search-with-tostore-splade-hybrid-search-on-device-rag-7od) — DEV #flutter (on-device AI) · 26 Dec 2026
 - [native-v0.21.0-dev.20261214](https://github.com/DenisovAV/flutter_edge_ai/releases/tag/native-v0.21.0-dev.20261214) — flutter_gemma Releases · 15 Dec 2026
 
 ### Cross-Platform Runtimes
