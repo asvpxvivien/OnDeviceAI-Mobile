@@ -71,7 +71,7 @@ Most real apps combine both: on-device for fast, private, everyday tasks, and cl
 The freshest releases of on-device AI runtimes and the latest articles from official blogs and the community.
 
 <!-- NEWS-START -->
-_Last automatic update: 29 December 2026 · [Browse the full archive →](news/README.md)_
+_Last automatic update: 30 December 2026 · [Browse the full archive →](news/README.md)_
 
 ### Android
 
@@ -85,7 +85,7 @@ _Last automatic update: 29 December 2026 · [Browse the full archive →](news/R
 ### iOS & Apple
 
 - [0.33.1](https://github.com/ml-explore/mlx-swift/releases/tag/0.33.1) — MLX Swift Releases · 7 Dec 2026
-- [Running On-Device Qwen3-TTS in an iOS Bilingual Reader: Core ML GPU Exclusion, URL Prosody Stripping, and a 300 MB PCM Cache](https://dev.to/jinghaozhao/running-on-device-qwen3-tts-in-an-ios-bilingual-reader-core-ml-gpu-exclusion-url-prosody-4m2m) — DEV #coreml · 25 Dec 2026
+- [3.6x Faster Encoding on the Neural Engine: VoxStudio's Four-Chunk Cohere Transcribe Encoder](https://dev.to/david_wang/36x-faster-encoding-on-the-neural-engine-voxstudios-four-chunk-cohere-transcribe-encoder-25bp) — DEV #coreml · 30 Dec 2026
 - [v1.2.0](https://github.com/argmaxinc/argmax-oss-swift/releases/tag/v1.2.0) — WhisperKit Releases · 18 Dec 2026
 
 ### Flutter
