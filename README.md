@@ -80,7 +80,6 @@ _Last automatic update: 31 December 2026 · [Browse the full archive →](news/R
 - [v1.5.0](https://github.com/google-ai-edge/mediapipe/releases/tag/v1.5.0) — MediaPipe Releases · 18 Dec 2026
 - [1.0.25](https://github.com/google-ai-edge/gallery/releases/tag/1.0.25) — AI Edge Gallery Releases · 17 Dec 2026
 - [Federis Edge: private, secure AI that runs inside your Android and iOS app](https://dev.to/federis-ai/federis-edge-private-secure-ai-that-runs-inside-your-android-and-ios-app-1k50) — DEV #litert · 10 Dec 2026
-- [Offline by Default: Shipping Gemini Nano Features Without a Server](https://dev.to/sivavishnu_r_1ee8971ed42d/offline-by-default-shipping-gemini-nano-features-without-a-server-4di4) — DEV #gemininano · 1 Dec 2026
 
 ### iOS & Apple
 
