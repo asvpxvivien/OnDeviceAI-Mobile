@@ -83,6 +83,7 @@ _Last automatic update: 31 December 2026 · [Browse the full archive →](news/R
 
 ### iOS & Apple
 
+- [1.4.1](https://github.com/huggingface/swift-transformers/releases/tag/1.4.1) — Swift Transformers Releases · 31 Dec 2026
 - [0.33.1](https://github.com/ml-explore/mlx-swift/releases/tag/0.33.1) — MLX Swift Releases · 7 Dec 2026
 - [3.6x Faster Encoding on the Neural Engine: VoxStudio's Four-Chunk Cohere Transcribe Encoder](https://dev.to/david_wang/36x-faster-encoding-on-the-neural-engine-voxstudios-four-chunk-cohere-transcribe-encoder-25bp) — DEV #coreml · 30 Dec 2026
 - [v1.2.0](https://github.com/argmaxinc/argmax-oss-swift/releases/tag/v1.2.0) — WhisperKit Releases · 18 Dec 2026
