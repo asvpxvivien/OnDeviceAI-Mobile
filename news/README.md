@@ -15,6 +15,10 @@ Each monthly page lists the newest updates first, grouped by category:
 ## Months
 
 <!-- INDEX-START -->
+### 2027
+
+- [January 2027](2027/2027-01.md) — 1 articles
+
 ### 2026
 
 - [December 2026](2026/2026-12.md) — 85 articles
